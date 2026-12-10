@@ -1,6 +1,6 @@
 city,country,main,description,temperature,created_at
-London,GB,Clouds,overcast clouds,12,2026-12-09T22:37:51
-Sylhet Division,BD,Clear,clear sky,13,2026-12-09T22:37:51
-Paris,FR,Clouds,overcast clouds,11,2026-12-09T22:37:51
-Tokyo,JP,Clouds,broken clouds,9,2026-12-09T22:37:52
-Madrid,ES,Clear,clear sky,5,2026-12-09T22:37:52
+London,GB,Rain,light rain,12,2026-12-10T10:57:46
+Sylhet Division,BD,Clear,clear sky,21,2026-12-10T10:57:46
+Paris,FR,Rain,moderate rain,11,2026-12-10T10:57:46
+Tokyo,JP,Rain,heavy intensity rain,7,2026-12-10T10:57:46
+Madrid,ES,Clear,clear sky,8,2026-12-10T10:57:46
